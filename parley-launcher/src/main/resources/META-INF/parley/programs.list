@@ -7,3 +7,7 @@ fshstudio              | us.bringardner:parley-fsh-studio                |      
 pssh                   | us.bringardner.parley:parley-ssh                |                                              | The Parley SSH client
 pfiles                 | us.bringardner.parley:parley-files-viewer       |                                              | Parley Files: the files viewer
 pfv                    | us.bringardner.parley:parley-files-viewer-tui   |                                              | The Parley files viewer for a terminal
+mqttserver             | us.bringardner.parley:parley-mqtt               | us.bringardner.parley.mqtt.MqttServer        | The Parley MQTT broker
+mqttpub                | us.bringardner.parley:parley-mqtt               | us.bringardner.parley.mqtt.tools.MqttPub     | Publish a message to an MQTT broker
+mqttsub                | us.bringardner.parley:parley-mqtt               | us.bringardner.parley.mqtt.tools.MqttSub     | Subscribe to an MQTT broker and print the messages
+mqttbench              | us.bringardner.parley:parley-mqtt               | us.bringardner.parley.mqtt.tools.MqttBench   | Measure an MQTT broker's throughput and latency

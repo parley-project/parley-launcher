@@ -842,6 +842,14 @@ class LauncherTest {
 		assertNull(c.find("pssh").mainClass);
 		assertEquals("us.bringardner:parley-fsh-studio", c.find("fshstudio").artifact());
 		assertEquals("us.bringardner.parley:parley-files-viewer", c.find("pfiles").artifact());
+		for(String n : new String[] { "mqttserver", "mqttpub", "mqttsub", "mqttbench" }) {
+			assertEquals("us.bringardner.parley:parley-mqtt", c.find(n).artifact(), n);
+			assertFalse(c.find(n).description.isEmpty(), n);
+		}
+		assertEquals("us.bringardner.parley.mqtt.MqttServer", c.find("mqttserver").mainClass);
+		assertEquals("us.bringardner.parley.mqtt.tools.MqttPub", c.find("mqttpub").mainClass);
+		assertEquals("us.bringardner.parley.mqtt.tools.MqttSub", c.find("mqttsub").mainClass);
+		assertEquals("us.bringardner.parley.mqtt.tools.MqttBench", c.find("mqttbench").mainClass);
 		// (the names before Fsh Studio and Parley Files, and the JavaFX programs, are gone)
 		for(String gone : new String[] { "fshide", "fsh-ide", "fsh-ide-fx", "parley-files-viewer", "parley-files-viewer-fx" }) {
 			assertNull(c.find(gone), gone);
